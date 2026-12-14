@@ -10,7 +10,7 @@ LPHOSTENT __stdcall hk_gethostbyname(const char* name);
 
 LPHOSTENT __stdcall worldshift_hk_gethostbyname(const char* name) {
   if (name && !__strcmp(name, "worldshift-game.com"))
-    return ogethostbyname("motd.openspy.net");
+    return ogethostbyname("motd.renwspy.com");
   else
     return hk_gethostbyname(name);
 }

@@ -43,10 +43,10 @@ LPHOSTENT __stdcall sta2_hk_gethostbyname(const char* name) {
     // The game's "gamespy.cfg" specifies this server address several times, to "re-direct through activision".
     // Any other GameSpy references are handled by openspy-client's globally hooked gethostbyname function.
     if (name && !__strcmp(name, "STArmada2.activision.com")) 
-        return ogethostbyname("master.openspy.net");
-    // Speed up the lobby connection by avoiding a DNS lookup timeout by redirecting away from defunct MOTD domain to OpenSpy's.
+        return ogethostbyname("master.renwspy.com");
+    // Speed up the lobby connection by avoiding a DNS lookup timeout by redirecting away from defunct MOTD domain to RenwSpy's.
     else if (name && !__strcmp(name, "www.armada2.com")) 
-        return ogethostbyname("motd.openspy.net");
+        return ogethostbyname("motd.renwspy.com");
     else
         return hk_gethostbyname(name);
 }

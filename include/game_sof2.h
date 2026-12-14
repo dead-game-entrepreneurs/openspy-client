@@ -10,7 +10,7 @@ LPHOSTENT __stdcall hk_gethostbyname(const char* name);
 
 LPHOSTENT __stdcall sof2_hk_gethostbyname(const char* name) {
   if (name && !__strcmp(name, "master.sof2.ravensoft.com"))
-    return ogethostbyname("master.openspy.net");
+    return ogethostbyname("master.renwspy.com");
   else
     return hk_gethostbyname(name);
 }
@@ -22,7 +22,7 @@ __forceinline static void sof2_hook_gs() {
 
 // GOG v1.3 extra patch
 __forceinline static void sof2_patch_gog() {
-  patch_if_match((void*)0x0055A9AC, "localhost 2.ravensoft.com", "master.openspy.net", 25, 19);
+  patch_if_match((void*)0x0055A9AC, "localhost 2.ravensoft.com", "master.renwspy.com", 25, 19);
 }
 
 __noinline static void patch_sof2() {
