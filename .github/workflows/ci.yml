@@ -13,6 +13,9 @@ on:
     types: [opened, synchronize, reopened]
     paths: ['**/premake5.lua', '**/*.h', '**/*.c']
 
+permissions:
+  contents: write # create releases
+
 env:
   SOLUTION_FILE_PATH: ./build/openspy-client.sln
   BUILD_CONFIGURATION: Release
