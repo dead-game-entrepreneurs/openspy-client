@@ -10,7 +10,7 @@ LPHOSTENT __stdcall hk_gethostbyname(const char* name);
 
 LPHOSTENT __stdcall stbc_hk_gethostbyname(const char* name) {
   if (name && !__strcmp(name, "stbridgecmnd01.activision.com"))
-    return ogethostbyname("master.openspy.net");
+    return ogethostbyname("master.renwspy.com");
   else
     return hk_gethostbyname(name);
 }

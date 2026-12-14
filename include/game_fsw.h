@@ -18,7 +18,7 @@ __forceinline static int fsw_gs_copy_string(char* dst, const char* src) {
     char* p;
     __strncpy(dst, src, 511);
     if (p = __stristr(dst, ".availa.nordicgames.at")) {
-      __strcpy(p, ".available.openspy.net");
+      __strcpy(p, ".available.renwspy.com");
     }
     return 1;
   }

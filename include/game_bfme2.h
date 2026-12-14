@@ -19,9 +19,9 @@ LPHOSTENT __stdcall hk_gethostbyname(const char* name);
 
 LPHOSTENT __stdcall bfme2_hk_gethostbyname(const char* name) {
   if (name && !__strcmp(name, "servserv.generals.ea.com"))
-    return ogethostbyname("motd.openspy.net");
+    return ogethostbyname("motd.renwspy.com");
   else if (name && !__strcmp(name, "na.llnet.eadownloads.ea.com"))
-    return ogethostbyname("motd.openspy.net");
+    return ogethostbyname("motd.renwspy.com");
   else
     return hk_gethostbyname(name);
 }

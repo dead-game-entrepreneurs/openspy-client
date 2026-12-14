@@ -14,19 +14,19 @@ __forceinline static void ut3_patch_gsmd5print_v21() {
 
 // Strings (UT3 v2.1)
 __forceinline static void ut3_patch_strings_v21() {
-	patch_if_match((void*)0x01D2AE70, "u3.epicgames.com", "gpsp.openspy.net", 16, 17);
-	patch_if_match((void*)0x01D2A738, "u3.epicgames.com", "gpcm.openspy.net", 16, 17);
-	patch_if_match((void*)0x01D27DB8, "u3.epicgames.com", "%s.available.openspy.net", 16, 25);
-	patch_if_match((void*)0x01D2E18C, "u3.epicgames.com", "%s.ms%d.openspy.net", 16, 20);
-	//write_mem((void*)0x01B3D338, "http://%s.sake.openspy.net/SakeStorageServer/StorageServer.asmx", 64);
-	//write_mem((void*)0x01D27CA0, "http://%s.sake.openspy.net/SakeStorageServer/StorageServer.asmx", 64);
-	//write_mem((void*)0x01B3D3E8, "http://%s.comp.pubsvs.openspy.net/CompetitionService/CompetitionService.asmx", 77);
-	//write_mem((void*)0x01D27AD0, "http://%s.comp.pubsvs.openspy.net/CompetitionService/CompetitionService.asmx", 77);
-	patch_if_match((void*)0x01D29634, "u3.epicgames.com", "%s.master.openspy.net", 16, 22);
-	//write_mem((void*)0x01D27E90, "http://motd.openspy.net/motd/motd.asp", 22);
-	//write_mem((void*)0x01D27E28, "http://motd.openspy.net/motd/vercheck.asp", 42);
-	//write_mem((void*)0x01D27F08, "http://motd.openspy.net/motd/vercheck.asp", 42);
-	//write_mem((void*)0x01D27380, "http://%s.auth.pubsvs.openspy.net/AuthService/AuthService.asmx\x00", 64);
+	patch_if_match((void*)0x01D2AE70, "u3.epicgames.com", "gpsp.renwspy.com", 16, 17);
+	patch_if_match((void*)0x01D2A738, "u3.epicgames.com", "gpcm.renwspy.com", 16, 17);
+	patch_if_match((void*)0x01D27DB8, "u3.epicgames.com", "%s.available.renwspy.com", 16, 25);
+	patch_if_match((void*)0x01D2E18C, "u3.epicgames.com", "%s.ms%d.renwspy.com", 16, 20);
+	//write_mem((void*)0x01B3D338, "http://%s.sake.renwspy.com/SakeStorageServer/StorageServer.asmx", 64);
+	//write_mem((void*)0x01D27CA0, "http://%s.sake.renwspy.com/SakeStorageServer/StorageServer.asmx", 64);
+	//write_mem((void*)0x01B3D3E8, "http://%s.comp.pubsvs.renwspy.com/CompetitionService/CompetitionService.asmx", 77);
+	//write_mem((void*)0x01D27AD0, "http://%s.comp.pubsvs.renwspy.com/CompetitionService/CompetitionService.asmx", 77);
+	patch_if_match((void*)0x01D29634, "u3.epicgames.com", "%s.master.renwspy.com", 16, 22);
+	//write_mem((void*)0x01D27E90, "http://motd.renwspy.com/motd/motd.asp", 22);
+	//write_mem((void*)0x01D27E28, "http://motd.renwspy.com/motd/vercheck.asp", 42);
+	//write_mem((void*)0x01D27F08, "http://motd.renwspy.com/motd/vercheck.asp", 42);
+	//write_mem((void*)0x01D27380, "http://%s.auth.pubsvs.renwspy.com/AuthService/AuthService.asmx\x00", 64);
 }
 
 // Disable HTTPS

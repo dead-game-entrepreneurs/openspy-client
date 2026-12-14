@@ -323,22 +323,22 @@ __forceinline static int gs_copy_string(char* dst, const char* src) {
     __strncpy(dst, src, 511);
     s = dst+(p-src);
     while (p = __stristr(s, "gamespy.")) {
-      if ((p[8] == 'c' || p[8] == 'C') &&
-          (p[9] == 'o' || p[9] == 'O') &&
-          (p[10] == 'm' || p[10] == 'M')) {
-        p[8] = 'n';
-        p[9] = 'e';
-        p[10] = 't';
-      } else if ((p[8] != 'n' && p[8] != 'N') ||
-                 (p[9] != 'e' && p[9] != 'E') ||
-                 (p[10] != 't' && p[10] != 'T')) {
+      if ((p[8] == 'n' || p[8] == 'N') &&
+          (p[9] == 'e' || p[9] == 'E') &&
+          (p[10] == 't' || p[10] == 'T')) {
+        p[8] = 'c';
+        p[9] = 'o';
+        p[10] = 'm';
+      } else if ((p[8] != 'c' && p[8] != 'C') ||
+                 (p[9] != 'o' && p[9] != 'O') ||
+                 (p[10] != 'm' && p[10] != 'M')) {
         s = p+8;
         continue;
       }
-      p[0] = 'o';
-      p[1] = 'p';
-      p[2] = 'e';
-      p[3] = 'n';
+      p[0] = 'r';
+      p[1] = 'e';
+      p[2] = 'n';
+      p[3] = 'w';
       s = p+11;
     }
     return 1;
@@ -352,7 +352,7 @@ __forceinline static int fesl_copy_string(char* dst, const char* src) {
     p += 5;
     unsigned int len = (((p-src) > 500) ? 500 : (p-src));
     __strncpy(dst, src, len);
-    __strcpy(dst+len, "openspy.net");
+    __strcpy(dst+len, "renwspy.com");
     return 1;
   }
   return 0;
